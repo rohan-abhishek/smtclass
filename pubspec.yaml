@@ -1,0 +1,63 @@
+name: smtclass
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management, routing, bindings
+  get: ^4.7.3
+
+  # Firebase and Google Sign In
+  firebase_core: ^4.9.0
+  firebase_auth: ^6.5.1
+  google_sign_in: ^7.2.0
+
+  # API
+  dio: ^5.9.2
+
+  # Local storage
+  shared_preferences: ^2.5.5
+
+  # Images and UI loading
+  cached_network_image: ^3.4.1
+  flutter_svg: ^2.3.0
+  shimmer: ^3.0.0
+  lottie: ^3.3.3
+
+  # Internet connectivity
+  connectivity_plus: ^7.1.1
+
+  # Open external links
+  url_launcher: ^6.3.2
+
+  # Date and time formatting
+  intl: ^0.20.2
+  carousel_slider: ^5.1.2
+  marqueer: ^2.5.0
+  marquee: ^2.3.0
+  animated_text_kit: ^4.3.0
+  scroll_loop_auto_scroll: ^0.0.5
+  video_player: ^2.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/image/
+    - assets/icon/
+    - assets/video/
